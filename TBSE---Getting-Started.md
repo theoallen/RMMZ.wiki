@@ -14,4 +14,8 @@ The homework is not done yet. Due to how the action sequence is processed in thi
 ### 2.1.1 Spriteset Format
 TBSE allows you to use your very own format of a sprite sheet. Whether you want to use the default RPG Maker SV sheet or be liberal about it. That said, you have to set the rules within the plugin parameter. Let's take a look.
 
-![Cell Size](https://i.imgur.com/F2yCesT.jpg)
+![Sprite Size](https://i.imgur.com/F2yCesT.jpg)
+
+The default TBSE sprite format uses the default MZ side view sprites, which are 6 rows and 9 columns.
+
+![Sprite size](https://i.imgur.com/5E6cTYO.jpg)
