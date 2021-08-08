@@ -73,4 +73,4 @@ The result
 
 ![suffix sample](https://i.imgur.com/78CAsh9.gif)
 
-And that's all folks. Make the rest of the motions.
+And that's all folks. Make the rest of the motions yourself.
