@@ -22,6 +22,8 @@ However, you're free to change this format as you see fit. For example, you want
 
 ![Sample](https://i.imgur.com/iddaIah.jpg)
 
+(Image credit: [香月清人](https://twitter.com/kasasiti) for the base, [richter_h](https://twitter.com/richter_h_) for the edit)
+
 ### 2.2 Naming Rules
 
 Using our previous sprite sample, let's name the sprite name "Gunslinger.png" and put them in at "img/sv_actors" folder. To use the sprite as the battler graphic, go ahead to the actor database and change the SV battler graphic to our "Gunslinger" graphic. The graphic might look like it is being cut, but it will not be a problem.
@@ -43,3 +45,32 @@ The number represents the common event ID you're going to use as the idle sequen
 
 In TBSE, you are free to pick any frame within your sprite set at any time without restriction. However, the consequence is that you have to manually configure how your animation behaves. In this example, we are going to make an idle animation. In TBSE, each frame in a sprite has an index value. We are going to use this index value to manually create a motion. See the following image sample.
 
+![sample idle](https://i.imgur.com/0cO1DXg.jpg)
+
+Using the following example, we are going to use index 0-1-2-3 then repeat, as an idle animation. Go to the common event menu and use the plugin command as follow.
+
+![sample setup](https://i.imgur.com/4MP8Zye.jpg)
+
+The frame field is used to determine which index we are going to pick as a motion. Then it will stay for a duration (in frame per second) determined in the wait field. We will leave the suffix field empty for now since we do not need an extra sprite. The result is going to be like this.
+
+![sample idle anim](https://i.imgur.com/WZOP4kj.gif)
+
+A standard boring idle you may have seen multiple times. To make it less boring, we could try to spice it up a bit by adding a delay before the breathing motion. For example, adding a longer delay when playing index 0 and a faster delay on everything else.
+
+![sample idle2](https://i.imgur.com/pK3pCiM.jpg)
+
+![sample idle anim2](https://i.imgur.com/JUads4Y.gif)
+
+In my opinion, this is less boring. However, for a sake of more examples in this wiki, we can even enhance this further. Let's say, we are going to use the second sprite set that we named "Gunslinger_2.png". We are going to use the following motion in our animation.
+
+![more sample](https://i.imgur.com/ViPFs8X.jpg)
+
+The animation index are as follow: 20-21-20-21-20-21-20-21-22-23. The animation will be played after a few loops on breathing animation. To use the second sprite, we use the suffix field.
+
+![suffix](https://i.imgur.com/QaywkKV.jpg)
+
+The result
+
+![suffix sample](https://i.imgur.com/78CAsh9.gif)
+
+And that's all folks. Make the rest of the motions.
