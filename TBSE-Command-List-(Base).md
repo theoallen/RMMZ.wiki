@@ -5,19 +5,19 @@ Below is a comprehensive list of the base commands that are available in TBSE. (
 # Table of contents:
 
 1. [Set Pose](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#1-set-pose)
-2. [Set Pose (Cell Pick)]()
-3. [Move]()
-4. [Anchor Position]()
-5. [Action Effect]()
-6. [Play Animation]()
-7. [Alter Effect]()
-8. [Change Target]()
-9. [Change State]()
-10. [Force Action]()
-11. [Visible & Flips]()
-12. [Check Collapse]()
-13. [Perform Collapse]()
-14. [Force Result]()
+2. [Set Pose (Cell Pick)](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#2-set-pose-cell-pick)
+3. [Move](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#3-move)
+4. [Anchor Position](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#4-anchor-position)
+5. [Action Effect](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#5-action-effect)
+6. [Play Animation](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#6-play-animation)
+7. [Alter Effect](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#7-alter-effect)
+8. [Change Target](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#8-change-target)
+9. [Change State](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#9-change-state)
+10. [Force Action](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#10-force-action)
+11. [Visible & Flips](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#11-visible--flip)
+12. [Check Collapse](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#12-check-collapse)
+13. [Perform Collapse](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#13-perform-collapse)
+14. [Force Result](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#14-force-result)
 
 ## 1. Set Pose
 
