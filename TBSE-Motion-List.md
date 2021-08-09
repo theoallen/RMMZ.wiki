@@ -32,11 +32,20 @@ This motion will be played when the party members are victorious. Only valid for
 This motion will be played when the party members are successfully escaped. Only valid for actors.
 
 ## 9. Skill Action
+
+This motion will be played when the character is using a skill. A default motion exists in the plugin configuration so that all of the skill uses the same motion, however, it is encouraged for you to customize each skill animation.
+
+... A comprehensive explanation to customize the animation is under construction ...
+
 ## 10. Item Action
+
+This motion will be played when the character is using an item. A default motion exists in the plugin configuration so that all of the items use the same motion.
+
+... A comprehensive explanation to customize the animation is under construction ...
 
 ## 11. Intro 
 
-This motion will be played at the beginning of the battle. This motion does not exist in the plugin parameter configuration and you must configure it manually.
+This motion will be played at the beginning of the battle. This motion does not exist in the plugin configuration and you must configure it manually.
 
 ... A comprehensive explanation is under construction ...
 
