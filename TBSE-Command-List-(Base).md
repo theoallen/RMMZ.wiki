@@ -4,7 +4,7 @@ Below is a comprehensive list of the base commands that are available in TBSE. (
 
 # Table of contents:
 
-1. [Set Pose]()
+1. [Set Pose](#1-Set Pose)
 2. [Set Pose (Cell Pick)]()
 3. [Move]()
 4. [Anchor Position]()
