@@ -4,7 +4,7 @@ Below is a comprehensive list of the base commands that are available in TBSE. (
 
 # Table of contents:
 
-1. [Set Pose](#1-Set Pose)
+1. [Set Pose](https://github.com/theoallen/RMMZ/wiki/TBSE-Command-List-(Base)#1-set-pose)
 2. [Set Pose (Cell Pick)]()
 3. [Move]()
 4. [Anchor Position]()
@@ -14,11 +14,10 @@ Below is a comprehensive list of the base commands that are available in TBSE. (
 8. [Change Target]()
 9. [Change State]()
 10. [Force Action]()
-11. [Visible]()
-12. [Flip]()
-13. [Check Collapse]()
-14. [Perform Collapse]()
-15. [Force Result]()
+11. [Visible & Flips]()
+12. [Check Collapse]()
+13. [Perform Collapse]()
+14. [Force Result]()
 
 ## 1. Set Pose
 
@@ -109,24 +108,49 @@ Change (add/remove) the state of either the targets or self.
 
 ## 10. Force Action
 
+![Force Action](https://i.imgur.com/eAkPDqd.jpg)
+
+For all of the targets to perform an action sequence designated in the common event.
+
+## 11. Visible & Flip
+
+![Toggles1](https://i.imgur.com/Ahongn2.jpg) ![Toggles2](https://i.imgur.com/NRoVtuR.jpg)
+
+A toggleable command to set the visibility and flipping off the sprite ON/OFF
+
+## 12. Check Collapse
+
+![Check Collapse](https://i.imgur.com/K5PYsGH.jpg)
+
+This command is to check whether the target battlers are eligible to perform collapse motion. When they are, they will perform a collapsing effect.
+
 ... A comprehensive explanation is under construction ...
 
-## 11. Visible
+## 13. Perform Collapse
+
+![Perform Collapse](https://i.imgur.com/LsSf7IA.jpg)
+
+This command is used to perform a collapsing effect from the default RPG Maker. This is best used in the collapse motion and not anywhere else.
 
 ... A comprehensive explanation is under construction ...
 
-## 12. Flip
+## 14. Force Result
 
-... A comprehensive explanation is under construction ...
+![Force Result](https://i.imgur.com/5ClEePm.jpg)
 
-## 13. Check Collapse
+This command is to force the result of the application of the item/skill. Whether or not it will miss, hit, critical, or if the target evades the attack. The options are as follow:
 
-... A comprehensive explanation is under construction ...
+![Options](https://i.imgur.com/yF79Sir.jpg)
 
-## 14. Perform Collapse
+* Default = Stop forcing the result (revert back).
+* Hit = Whether the next attack is going to hit or miss.
+* Evade = Whether the target is going to evade the attack or not.
+* Critical = Whether the application of the skill yields critical or not.
 
-... A comprehensive explanation is under construction ...
+![Result](https://i.imgur.com/TdxjQJK.jpg)
 
-## 15. Force Result
+* Roll = Using a default roll method. If it yields true, all the next following attacks will follow. For example, if by using roll, the battler rolled a critical and they will do 10 hit attacks, all 10 hit attacks will yield a critical attack. Otherwise, it will not.
+* Success = The result is forced to succeed until reset.
+* Fail = The result is forced to fail until reset.
 
 ... A comprehensive explanation is under construction ...
