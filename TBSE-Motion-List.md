@@ -1,0 +1,53 @@
+# List of motion types
+## 1. Idle 
+
+This motion is played when the character is in the idle phase. However, the idle motion will be overridden by Dead motion when the character is dead. Pinch motion when the character is at low HP. Or state motion when the character is under influence of a certain state. At the start of the battle, the starting index of the idle motion will be randomized, thus you will not always start at the beginning of the animation sequence.
+
+## 2. Damaged 
+
+This motion will be automatically played when the battler took damage. It returns to idle motion afterward.
+
+## 3. Pinch 
+
+This motion will override the idle motion when the character is at low HP.
+
+## 4. Evade 
+
+This motion will be automatically played when the character successfully evades an attack.
+
+## 5. Post Action 
+
+This motion will be automatically played after the character does an action (skill action or item). This motion is recommended to use to make the character return to its current position.
+
+## 6. Dead 
+
+This motion will override the idle motion when the character is dead.
+
+## 7. Victory Pose
+
+This motion will be played when the party members are victorious. Only valid for actors.
+
+## 8. Escape
+
+This motion will be played when the party members are successfully escaped. Only valid for actors.
+
+## 9. Skill Action
+## 10. Item Action
+
+## 11. Intro 
+
+This motion will be played at the beginning of the battle. This motion does not exist in the plugin parameter configuration and you must configure it manually.
+
+... A comprehensive explanation is under construction ...
+
+## 12. Collapse
+
+This motion will be played when the character as a transition to the dead motion. This motion does not exist in the plugin parameter configuration and you must configure it manually.
+
+... A comprehensive explanation is under construction ...
+
+# Overriding Motion
+
+By default, all actors and enemies alike are using the same [default motion](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#31-setting-up-default-motions). However, at some point, you may want to make a certain character has a unique idle sequence. Hence you need to override the default setting for some particular characters.
+
+... A comprehensive explanation is under construction ...
