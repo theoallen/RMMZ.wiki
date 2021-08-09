@@ -17,7 +17,7 @@ This motion will be automatically played when the character successfully evades 
 
 ## 5. Post Action 
 
-This motion will be automatically played after the character does an action (skill action or item). This motion is recommended to use to make the character return to its current position.
+This motion will be automatically played after the character does an action (skill action or item). This motion is recommended to use to make the character return to its home position.
 
 ## 6. Dead 
 
