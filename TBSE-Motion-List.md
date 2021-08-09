@@ -55,6 +55,10 @@ This motion will be played when the character as a transition to the dead motion
 
 ... A comprehensive explanation is under construction ...
 
+## 13. State-based
+
+This motion will override the idle motion and took the highest priority (after dead) when the character is under influence of a state and the state is tagged to have a custom idle motion.
+
 # Overriding Motion
 
 By default, all actors and enemies alike are using the same [default motion](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#31-setting-up-default-motions). However, at some point, you may want to make a certain character has a unique idle sequence. Hence you need to override the default setting for some particular characters.
