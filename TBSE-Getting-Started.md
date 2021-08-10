@@ -2,6 +2,16 @@ This page will tell you how to get started to use TBSE for your RPG Maker MZ pro
 
 **DISCLAIMER: THE PLUGIN IS NOT YET FINISHED. IMAGES SHOWN BELOW ARE SUBJECT TO CHANGE**
 
+# Table of Contents
+* 1 [Installation](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#1-installation)
+* 2 [Spriteset Rules](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#2-spriteset-rules)
+* 2.1 [Spriteset Format](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#21-spriteset-format)
+* 2.2 [Naming Rules](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#22-naming-rules)
+* 3 [Motion](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#3-motions)
+* 3.1 [Setting up default motion](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#31-setting-up-default-motions)
+* 3.2 [Creating idle motion](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#32-creating-idle-motion)
+* 3.3 [Creating item & skill action]()
+
 ## 1. Installation
 
 Drop [this plugin](https://github.com/theoallen/RMMZ/blob/master/Sandbox/TBSE_MZ.js) in your project at the "js/plugins" directory. Enable it through the plugin manager.
@@ -35,13 +45,13 @@ However, 6x4 sprite size is very limited in terms of available animation frames.
 ## 3. Motions
 
 ### 3.1 Setting up default motions
-TBSE uses the versatility of the plugin commands introduced in RPG Maker MZ. And thus, we are going to use common events to do our animation. First of all, we have to determine each of these motions belongs to which slot in our common events.
+TBSE uses the versatility of the plugin commands introduced in RPG Maker MZ. And thus, we are going to use common events to do our animation. First of all, we have to determine each of these motions belongs to which slot in our common events. [See the list of available motions here](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List).
 
 ![Default Motion](https://i.imgur.com/AShYBEe.jpg)
 
-The number represents the common event ID you're going to use as the idle sequence. The animation will be universally used by all actor battlers (and enemies that you have tagged it as animated). If you do not wish to use the default ID, you may change it here. In this example, we are going to use a common event ID to set our animation up.
+The number represents the common event ID you're going to use as the idle sequence. The animation will be universally used by all actor battlers (and enemies that you have tagged it as animated). If you do not wish to use the default ID, you may change it here. In this example, we are going to use the default common event ID to set our animation up.
 
-### 3.2 Creating motion
+### 3.2 Creating idle motion
 
 In TBSE, you are free to pick any frame within your sprite set at any time without restriction. However, the consequence is that you have to manually configure how your animation behaves. In this example, we are going to make an idle animation. In TBSE, each frame in a sprite has an index value. We are going to use this index value to manually create a motion. See the following image sample.
 
@@ -72,5 +82,9 @@ The animation index are as follow: 20-21-20-21-20-21-20-21-22-23. The animation 
 The result
 
 ![suffix sample](https://i.imgur.com/78CAsh9.gif)
+
+### 3.3 Creating item & skill action
+
+....
 
 And that's all folks. Make the rest of the motions yourself.
