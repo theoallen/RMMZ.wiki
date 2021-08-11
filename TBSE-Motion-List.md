@@ -4,20 +4,20 @@ Here is the list of motion types used in TBSE. Motion marked as default motion h
 
 ## Table of Contents
 
-1. Idle
-2. Damaged
-3. Pinch
-4. Evade
-5. Post Action
-6. Dead
-7. Victory 
-8. Escape
-9. Skill Action
-10. Item Action
-11. Intro
-12. Collapse
-13. State-Based
-14. Overriding Default Motion
+1. [Idle](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#1-idle)
+2. [Damaged](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#2-damaged)
+3. [Pinch](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#3-pinch)
+4. [Evade](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#4-evade)
+5. [Post Action](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#5-post-action)
+6. [Dead](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#6-dead)
+7. [Victory](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#7-victory) 
+8. [Escape](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#8-escape)
+9. [Skill Action](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#9-skill-action)
+10. [Item Action](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#10-item-action)
+11. [Intro](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#11-intro)
+12. [Collapse](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#12-collapse)
+13. [State-Based](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#13-state-based)
+14. [Overriding Default Motion](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#overriding-motion)
 
 ## 1. Idle 
 
