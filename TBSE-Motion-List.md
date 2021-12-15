@@ -6,7 +6,7 @@ Here is the list of motion types used in TBSE. Motion marked as default motion h
 
 1. [Idle](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#1-idle)
 2. [Damaged](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#2-damaged)
-3. [Pinch](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#3-pinch)
+3. [Crisis](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#3-crisis)
 4. [Evade](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#4-evade)
 5. [Post Action](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#5-post-action)
 6. [Dead](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List#6-dead)
@@ -35,11 +35,11 @@ Default motion: ✓ (Mandatory)
 
 This motion will be automatically played when the battler took damage. It returns to idle motion afterward.
 
-## 3. Pinch 
+## 3. Crisis 
 
 Default motion: ✓ (Mandatory)
 
-This motion will override the idle motion when the character is at low HP.
+This motion will override the idle motion when the character is at low HP (25% or below).
 
 ## 4. Evade 
 
@@ -93,7 +93,7 @@ This motion will be played when the character is using an item. A default motion
 
 Default motion: X
 
-This motion will be played at the beginning of the battle. This motion does not exist in the plugin configuration and you must configure it manually.
+This motion will be played at the beginning of the battle. (NOT YET IMPLEMENTED)
 
 ... A comprehensive explanation is under construction ...
 
@@ -109,7 +109,7 @@ This motion will be played when the character as a transition to the dead motion
 
 Default motion: X
 
-This motion will override the idle motion and took the highest priority (after dead) when the character is under influence of a state and the state is tagged to have a custom idle motion.
+This motion will override the idle motion and take the highest priority (after dead) when the character is under influence of a state and the state is tagged to have a custom idle motion.
 
 # Overriding Motion
 
