@@ -1,12 +1,12 @@
 Note tag references you can use in TBSE
 
 # Table of Contents
-* 1 `<tbse motion: name>`
-* 2 `<tbse {motionname}: name>`
-* 3 `<counter skill: id>`
-* 4 `<animated: sheetname>`
-* 5 `<animation: id>`
-* 6 `<flip>`
+* 1 [`<tbse motion: name>`](https://github.com/theoallen/RMMZ/wiki/TBSE-Notetag-References#1-tbse-motion-name)
+* 2 [`<tbse {motionname}: name>`](https://github.com/theoallen/RMMZ/wiki/TBSE-Notetag-References#2-tbse-motionname-name)
+* 3 [`<counter skill: id>`](https://github.com/theoallen/RMMZ/wiki/TBSE-Notetag-References#3-counter-skill-id)
+* 4 [`<animated: sheetname>`](https://github.com/theoallen/RMMZ/wiki/TBSE-Notetag-References#4-animated-sheetname)
+* 5 [`<animation: id>`](https://github.com/theoallen/RMMZ/wiki/TBSE-Notetag-References#5-animation-id)
+* 6 [`<flip>`](https://github.com/theoallen/RMMZ/wiki/TBSE-Notetag-References#6-flip)
 
 ## 1. `<tbse motion: name>`
 
