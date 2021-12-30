@@ -51,6 +51,8 @@ TBSE uses the versatility of the plugin commands introduced in RPG Maker MZ. And
 
 The number represents the common event ID you're going to use as the idle sequence. The animation will be universally used by all actor battlers (and enemies that you have tagged it as animated). If you do not wish to use the default ID, you may change it here. In this example, we are going to use the default common event ID to set our animation up.
 
+**Note:** For a sake of simplicity, you can always set all the default motions to refer to the same common event. For example, set all values to 1 (the first common event), nothing is gonna break.
+
 ### 3.2 Creating idle motion
 
 In TBSE, you are free to pick any frame within your sprite set at any time without restriction. However, the consequence is that you have to manually configure how your animation behaves. In this example, we are going to make an idle animation. In TBSE, each frame in a sprite has an index value. We are going to use this index value to manually create a motion. See the following image sample.
