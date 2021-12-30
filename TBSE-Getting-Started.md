@@ -10,7 +10,7 @@ This page will tell you how to get started to use TBSE for your RPG Maker MZ pro
 * 3 [Motion](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#3-motions)
 * 3.1 [Setting up default motion](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#31-setting-up-default-motions)
 * 3.2 [Creating idle motion](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#32-creating-idle-motion)
-* 3.3 [Creating item & skill action]()
+* 3.3 [Creating item & skill action](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#33-creating-item--skill-action)
 
 ## 1. Installation
 
