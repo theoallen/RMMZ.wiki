@@ -1,7 +1,5 @@
 This page will tell you how to get started to use TBSE for your RPG Maker MZ project. 
 
-**DISCLAIMER: THE PLUGIN IS NOT YET FINISHED. IMAGES SHOWN BELOW ARE SUBJECT TO CHANGE**
-
 # Table of Contents
 * 1 [Installation](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#1-installation)
 * 2 [Spriteset Rules](https://github.com/theoallen/RMMZ/wiki/TBSE-Getting-Started#2-spriteset-rules)
@@ -89,6 +87,8 @@ The result
 
 By default, when you use a skill or an item, it follows the default action sequence you set from the configuration. You have two ways to customize the action sequence for each skill.
 
+To understand how action sequence works before you're making one, [please read this page](https://github.com/theoallen/RMMZ/wiki/TBSE-How-Action-Sequence-Works).
+
 #### First method: Assign the common event ID through the item/skill effect
 
 ![assign skill action 1](https://i.imgur.com/HUzuhuh.jpg)
@@ -102,7 +102,5 @@ This way, you can assign and select the action sequence by using the interface p
 ![assign skill action 2.2](https://i.imgur.com/JYplKua.jpg)
 
 The second way is to use a note tag `<tbse motion: name>` and put the common event name on it. The name is case insensitive so you don't need to worry about a wrong capitalize. This way, you also do not need to worry about if you want to reorganize the order of the common event since it will search by its name. Do note that if you have two common events under the same name, it will always pick the earliest. 
-
-To understand how action sequence works before you're making one, [please read this page](https://github.com/theoallen/RMMZ/wiki/TBSE-How-Action-Sequence-Works).
 
 And that's all folks. Make the rest of the motions yourself.
