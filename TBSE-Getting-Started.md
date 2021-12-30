@@ -47,7 +47,7 @@ However, 6x4 sprite size is very limited in terms of available animation frames.
 ### 3.1 Setting up default motions
 TBSE uses the versatility of the plugin commands introduced in RPG Maker MZ. And thus, we are going to use common events to do our animation. First of all, we have to determine each of these motions belongs to which slot in our common events. [See the list of available motions here](https://github.com/theoallen/RMMZ/wiki/TBSE-Motion-List).
 
-![Default Motion](https://i.imgur.com/AShYBEe.jpg)
+![Default Motion](https://i.imgur.com/DXAymqv.jpg)
 
 The number represents the common event ID you're going to use as the idle sequence. The animation will be universally used by all actor battlers (and enemies that you have tagged it as animated). If you do not wish to use the default ID, you may change it here. In this example, we are going to use the default common event ID to set our animation up.
 
@@ -87,6 +87,22 @@ The result
 
 ### 3.3 Creating item & skill action
 
-....
+By default, when you use a skill or an item, it follows the default action sequence you set from the configuration. You have two ways to customize the action sequence for each skill.
+
+#### First method: Assign the common event ID through the item/skill effect
+
+![assign skill action 1](https://i.imgur.com/HUzuhuh.jpg)
+
+This way, you can assign and select the action sequence by using the interface provided by RPG Maker MZ. This also implies that this plugin completely disabled execute common events after the skill execution in favor of making it a sequence interface.
+
+#### Second method: Using the notetag
+
+![assign skill action 2.1](https://i.imgur.com/8C7HhME.jpg)
+
+![assign skill action 2.2](https://i.imgur.com/JYplKua.jpg)
+
+The second way is to use a note tag `<tbse motion: name>` and put the common event name on it. The name is case insensitive so you don't need to worry about a wrong capitalize. This way, you also do not need to worry about if you want to reorganize the order of the common event since it will search by its name. Do note that if you have two common events under the same name, it will always pick the earliest. 
+
+To understand how action sequence works before you're making one, [please read this page](https://github.com/theoallen/RMMZ/wiki/TBSE-How-Action-Sequence-Works).
 
 And that's all folks. Make the rest of the motions yourself.
